@@ -1,4 +1,4 @@
-# Glug
+# Glug / Ryder
 
 **fake / developer**
 
