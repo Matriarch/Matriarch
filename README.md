@@ -1,12 +1,8 @@
-<div align="center">
-
-# glug
+# Glug
 
 **fake / developer**
 
-`making . straight . bullshit`
-
-</div>
+*making . straight . bullshit*
 
 ---
 
@@ -25,10 +21,7 @@
 ![Python](https://img.shields.io/badge/Python-1C2533?style=flat-square&logo=python&logoColor=81B8E8)
 ![Java](https://img.shields.io/badge/Java-1C2533?style=flat-square&logo=openjdk&logoColor=81B8E8)
 
----
+### Contact
 
-<div align="center">
-
-[regigigas.org](https://regigigas.org/) · [dev@pridemail.cc](mailto:dev@pridemail.cc)
-
-</div>
+[![Website](https://img.shields.io/badge/regigigas.org-1C2533?style=flat-square&logo=cloudflare&logoColor=81B8E8)](https://regigigas.org/)
+[![Email](https://img.shields.io/badge/dev@pridemail.cc-1C2533?style=flat-square&logo=maildotru&logoColor=81B8E8)](mailto:dev@pridemail.cc)
