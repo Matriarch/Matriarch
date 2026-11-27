@@ -1,14 +1,34 @@
-# Hi, I'm Glug 👋
+<div align="center">
 
-fake / developer
+# glug
 
-- 🔭 I'm working on making . straight . bullshit
-- 💬 Ask me about Servers, infrastructure & automation
+**fake / developer**
 
-## Tech I use
+`making . straight . bullshit`
 
-![Proxmox](https://img.shields.io/badge/Proxmox-1f2328?style=for-the-badge&logo=proxmox&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1f2328?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-1f2328?style=for-the-badge&logo=linux&logoColor=white) ![Discord Bots](https://img.shields.io/badge/Discord%20Bots-1f2328?style=for-the-badge&logo=discordbots&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-1f2328?style=for-the-badge&logo=chatgpt&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-1f2328?style=for-the-badge&logo=codex&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-1f2328?style=for-the-badge&logo=claudecode&logoColor=white) ![Python](https://img.shields.io/badge/Python-1f2328?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-1f2328?style=for-the-badge&logo=java&logoColor=white)
+</div>
 
-## Find me
+---
 
-[Website](https://regigigas.org/) · [Email](mailto:dev@pridemail.cc)
+### Infrastructure & automation
+
+![Proxmox](https://img.shields.io/badge/Proxmox-1C2533?style=flat-square&logo=proxmox&logoColor=81B8E8)
+![Docker](https://img.shields.io/badge/Docker-1C2533?style=flat-square&logo=docker&logoColor=81B8E8)
+![Linux](https://img.shields.io/badge/Linux-1C2533?style=flat-square&logo=linux&logoColor=81B8E8)
+![Discord Bots](https://img.shields.io/badge/Discord_Bots-1C2533?style=flat-square&logo=discord&logoColor=81B8E8)
+
+### Development tools
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-1C2533?style=flat-square&logoColor=81B8E8)
+![Codex](https://img.shields.io/badge/Codex-1C2533?style=flat-square&logoColor=81B8E8)
+![Claude Code](https://img.shields.io/badge/Claude_Code-1C2533?style=flat-square&logo=claude&logoColor=81B8E8)
+![Python](https://img.shields.io/badge/Python-1C2533?style=flat-square&logo=python&logoColor=81B8E8)
+![Java](https://img.shields.io/badge/Java-1C2533?style=flat-square&logo=openjdk&logoColor=81B8E8)
+
+---
+
+<div align="center">
+
+[regigigas.org](https://regigigas.org/) · [dev@pridemail.cc](mailto:dev@pridemail.cc)
+
+</div>
