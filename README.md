@@ -1,27 +1,31 @@
 # Glug / Ryder
 
-**fake / developer**
+<img src="assets/ascii/glug.svg" width="480" alt="GLUG in original ASCII terminal lettering">
 
+**fake / developer**\
 *making . straight . bullshit*
 
----
+## `$ ls projects`
 
-### Infrastructure & automation
+**[DealAssistant](https://github.com/Matriarch/DealAssistant)**\
+A self-hosted Discord app for sharing payment details, converting prices, and sending reusable deal responses.
 
-![Proxmox](https://img.shields.io/badge/Proxmox-1C2533?style=flat-square&logo=proxmox&logoColor=81B8E8)
-![Docker](https://img.shields.io/badge/Docker-1C2533?style=flat-square&logo=docker&logoColor=81B8E8)
-![Linux](https://img.shields.io/badge/Linux-1C2533?style=flat-square&logo=linux&logoColor=81B8E8)
-![Discord Bots](https://img.shields.io/badge/Discord_Bots-1C2533?style=flat-square&logo=discord&logoColor=81B8E8)
+`JavaScript` · `Node.js` · `Discord`
 
-### Development tools
+<details>
+<summary><code>$ cat stack.conf</code></summary>
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-1C2533?style=flat-square&logoColor=81B8E8)
-![Codex](https://img.shields.io/badge/Codex-1C2533?style=flat-square&logoColor=81B8E8)
-![Claude Code](https://img.shields.io/badge/Claude_Code-1C2533?style=flat-square&logo=claude&logoColor=81B8E8)
-![Python](https://img.shields.io/badge/Python-1C2533?style=flat-square&logo=python&logoColor=81B8E8)
-![Java](https://img.shields.io/badge/Java-1C2533?style=flat-square&logo=openjdk&logoColor=81B8E8)
+My infrastructure and tools list also includes `Linux`, `Docker`, `Proxmox`, `Python`, `Java`, `Codex`, and `Claude Code`.
 
-### Contact
+</details>
 
-[![Website](https://img.shields.io/badge/regigigas.org-1C2533?style=flat-square&logo=cloudflare&logoColor=81B8E8)](https://regigigas.org/)
-[![Email](https://img.shields.io/badge/dev@pridemail.cc-1C2533?style=flat-square&logo=maildotru&logoColor=81B8E8)](mailto:dev@pridemail.cc)
+## `$ git activity`
+
+<p><a href="profile/stats.svg"><img src="profile/stats.svg" width="480" alt="GitHub Readme Stats card with stars, commits, pull requests, issues, repositories contributed to, and a circular letter rank"></a></p>
+<p><a href="profile/activity.svg"><img src="profile/activity.svg" width="480" alt="GitHub contribution totals, current and longest streaks, a 52-week calendar, and DealAssistant language distribution by source bytes"></a></p>
+
+[GitHub contribution history](https://github.com/Matriarch?tab=overview#contribution-activity) · [How these cards count activity](docs/PROFILE_SETUP.md#what-the-numbers-mean)
+
+## `$ cat contact`
+
+[regigigas.org](https://regigigas.org/) · [dev@pridemail.cc](mailto:dev@pridemail.cc)

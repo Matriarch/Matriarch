@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="119" viewBox="0 0 480 119" role="img" aria-labelledby="title description">
+  <title id="title">GLUG terminal mark</title>
+  <desc id="description">Four letters drawn using ASCII strokes inside a small dark terminal.</desc>
+  <rect x=".5" y=".5" width="479" height="118" rx="11" fill="#0D1117" stroke="#30363D"/>
+  <path d="M11 1h458a10 10 0 0 1 10 10v19H1V11A10 10 0 0 1 11 1Z" fill="#1C2533"/>
+  <path d="M1 30.5h478" stroke="#30363D"/>
+  <g font-family="ui-monospace, Consolas, Liberation Mono, monospace">
+    <circle cx="17" cy="15" r="3" fill="#81B8E8"/>
+    <text x="29" y="19" fill="#C9D1D9" font-size="11">matriarch ~</text>
+    <g fill="#81B8E8" font-size="13" style="white-space:pre">
+      <text x="26" y="50" xml:space="preserve"> ###   #      #   #   ### </text>
+      <text x="26" y="63" xml:space="preserve">#      #      #   #  #    </text>
+      <text x="26" y="76" xml:space="preserve">#  ##  #      #   #  #  ##</text>
+      <text x="26" y="89" xml:space="preserve">#   #  #      #   #  #   #</text>
+      <text x="26" y="102" xml:space="preserve"> ###   #####   ###    ### </text>
+    </g>
+    <path d="M314 44v59" stroke="#30363D"/>
+    <text x="334" y="67" fill="#8B949E" font-size="13">$ whoami</text>
+    <text x="334" y="91" fill="#C9D1D9" font-size="17">Glug / Ryder</text>
+  </g>
+</svg>
