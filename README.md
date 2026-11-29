@@ -23,9 +23,3 @@ My infrastructure and tools list also includes `Linux`, `Docker`, `Proxmox`, `Py
 
 <p><a href="profile/stats.svg"><img src="profile/stats.svg" width="520" alt="GitHub Readme Stats card with stars, commits, pull requests, issues, repositories contributed to, and a circular letter rank"></a></p>
 <p><a href="profile/activity.svg"><img src="profile/activity.svg" width="520" alt="GitHub contribution totals, current and longest streaks, a 52-week calendar, and DealAssistant language distribution by source bytes"></a></p>
-
-[GitHub contribution history](https://github.com/Matriarch?tab=overview#contribution-activity) · [How these cards count activity](docs/PROFILE_SETUP.md#what-the-numbers-mean)
-
-## `$ cat contact`
-
-[regigigas.org](https://regigigas.org/) · [dev@pridemail.cc](mailto:dev@pridemail.cc)
