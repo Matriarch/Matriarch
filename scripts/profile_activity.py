@@ -143,7 +143,7 @@ def render(counts, today, languages):
     summary = f"{total:,} contributions, current streak {current} {current_days}, longest streak {longest} {longest_days}. "
     summary += f"52-week calendar. {PROJECT} source bytes: " + ", ".join(descriptions) + "."
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="480" height="337" viewBox="0 0 480 337" role="img" aria-labelledby="title desc">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="520" height="365.08" viewBox="0 0 480 337" role="img" aria-labelledby="title desc">
   <title id="title">Contribution calendar and project languages</title>
   <desc id="desc">{escape(summary)}</desc>
   <style>

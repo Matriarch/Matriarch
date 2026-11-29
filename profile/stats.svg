@@ -1,8 +1,8 @@
 
       <svg
-        width="480"
+        width="520"
         height="177"
-        viewBox="0 0 480 177"
+        viewBox="0 0 520 177"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -110,7 +110,7 @@
           rx="10"
           height="99%"
           stroke="#30363D"
-          width="479"
+          width="519"
           fill="#0D1117"
           stroke-opacity="1"
         />
@@ -137,7 +137,7 @@
         >
 
     <g data-testid="rank-circle"
-          transform="translate(403.5, 38.5)">
+          transform="translate(443.5, 38.5)">
         <circle class="rank-circle-rim" cx="-10" cy="8" r="40" />
         <circle class="rank-circle" cx="-10" cy="8" r="40" />
         <g class="rank-text">
