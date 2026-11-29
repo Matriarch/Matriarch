@@ -6,7 +6,7 @@ The hybrid concept puts the existing profile voice above one featured project an
 | --- | --- |
 | [MartinHeinz](https://github.com/MartinHeinz/MartinHeinz) | Readme Stats scorecard, language card, and project links in the same visual system. |
 | [hedyhli](https://github.com/hedyhli/hedyhli) | A personal terminal introduction and preformatted art. |
-| [cxyfreedom](https://github.com/cxyfreedom/cxyfreedom) | In-repo SVGs plus separately scheduled generation. The workflow uses the built-in token and separates rendering from publishing. |
+| [cxyfreedom](https://github.com/cxyfreedom/cxyfreedom) | In-repo SVGs plus separately scheduled generation. The workflow uses the built-in token for GitHub REST reads and separates rendering from publishing. |
 | [vopswtf](https://github.com/vopswtf/vopswtf) | A detailed metrics dashboard, useful as a ceiling for density. |
 | [Awesome GitHub Profile README](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | Tool discovery and profiles with intentionally limited badge and widget usage. |
 

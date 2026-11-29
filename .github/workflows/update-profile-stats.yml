@@ -22,14 +22,15 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Generate the GitHub Readme Stats card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
-        with:
-          card: stats
-          options: "username=Matriarch&show_icons=true&include_all_commits=true&count_private=false&hide_rank=false&custom_title=GitHub%20stats&card_width=520&line_height=22&title_color=81B8E8&text_color=C9D1D9&icon_color=81B8E8&ring_color=81B8E8&bg_color=0D1117&border_color=30363D&border_radius=10&disable_animations=true"
-          core_version: "2.1.3"
-          fail_on_error: "true"
-          path: profile/stats.svg
+      - name: Fetch a fresh rank card
+        env:
+          STATS_URL: "https://github-readme-stats.vercel.app/api?username=Matriarch&show_icons=true&include_all_commits=true&count_private=false&hide_rank=false&custom_title=GitHub%20stats&card_width=520&line_height=22&title_color=81B8E8&text_color=C9D1D9&icon_color=81B8E8&ring_color=81B8E8&bg_color=0D1117&border_color=30363D&border_radius=10&disable_animations=true"
+        run: |
+          candidate="$RUNNER_TEMP/profile-stats.svg"
+          if ! curl --fail --silent --show-error --retry 2 --connect-timeout 8 --max-time 20 --output "$candidate" "$STATS_URL"; then
+            rm -f -- "$candidate"
+            echo "::warning::The public rank renderer could not be reached. Keeping the previous rank card."
+          fi
 
       - name: Generate the calendar and languages card
         run: python3 scripts/profile_activity.py
@@ -39,22 +40,42 @@ jobs:
       - name: Check the generated cards
         run: |
           python3 - <<'PY'
+          import os
           from pathlib import Path
           from xml.etree import ElementTree as ET
 
-          for name in ("stats", "activity"):
-              path = Path(f"profile/{name}.svg")
+          def read_svg(path):
               root = ET.parse(path).getroot()
               if root.tag != "{http://www.w3.org/2000/svg}svg":
-                  raise SystemExit(f"{name} is not an SVG")
-              if name == "stats":
-                  required = {"rank-circle", "stars", "commits", "prs", "issues", "contribs"}
-                  actual = {element.get("data-testid") for element in root.iter()}
-                  if not required <= actual:
-                      raise SystemExit(f"Missing stats card components: {required - actual}")
-                  lines = path.read_text(encoding="utf-8").splitlines()
-                  normalized = "\n".join(line.rstrip() for line in lines).rstrip() + "\n"
-                  path.write_text(normalized, encoding="utf-8", newline="\n")
+                  raise ValueError("Invalid SVG root")
+              return root
+
+          def read_rank(path):
+              root = read_svg(path)
+              required = {"rank-circle", "stars", "commits", "prs", "issues", "contribs"}
+              actual = {element.get("data-testid") for element in root.iter()}
+              if not required <= actual or root.get("width") != "520":
+                  raise ValueError("Rank card is missing the expected statistics or width")
+              for element in root.iter():
+                  if element.tag.rsplit("}", 1)[-1] in {"script", "foreignObject", "image"}:
+                      raise ValueError("Unexpected element in rank card")
+                  if any(key.rsplit("}", 1)[-1].startswith("on") for key in element.attrib):
+                      raise ValueError("Unexpected event handler in rank card")
+              return path.read_text(encoding="utf-8")
+
+          target = Path("profile/stats.svg")
+          candidate = Path(os.environ["RUNNER_TEMP"]) / "profile-stats.svg"
+          if candidate.is_file():
+              try:
+                  svg = read_rank(candidate)
+              except (ET.ParseError, ValueError):
+                  print("::warning::The public renderer returned an invalid rank card. Keeping the previous rank card.")
+              else:
+                  normalized = "\n".join(line.rstrip() for line in svg.splitlines()).rstrip() + "\n"
+                  target.write_text(normalized, encoding="utf-8", newline="\n")
+                  print("Validated a fresh rank card from the public renderer.")
+          read_rank(target)
+          read_svg(Path("profile/activity.svg"))
           PY
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
